@@ -1,0 +1,13 @@
+{
+  "admins": [7445620075],
+  "source": "-1001111111111",
+  "dest": "-1002222222222",
+  "button_enabled": true,
+  "button_text": "🔔 Join Channel",
+  "button_url": "https://t.me/yourchannel",
+  "replace_words": {
+    "Telegram": "TG"
+  },
+  "last_post_id": 0,
+  "image_url": "https://files.catbox.moe/hn7kyr.jpg"
+}
